@@ -155,15 +155,6 @@ The following features can be added in future versions:
 * 🔔 Weather alerts
 * 🗺️ Weather map integration
 
-## 📸 Screenshots
-
-Add screenshots of your application here after uploading them to the repository.
-
-Example:
-
-```markdown
-![Weather Application](screenshots/weather-app.png)
-```
 
 ## 📚 What I Learned
 
