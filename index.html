@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Weather Predictor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Animation -->
+  <div id="weatherAnimation"></div>
+
+  <div class="container">
+    <h1>🌦️ Smart Weather Predictor</h1>
+
+    <input type="text" id="city" placeholder="Enter city">
+    <button onclick="getWeather()">Search</button>
+
+    <div id="weatherBox">
+      <h2 id="cityName"></h2>
+      <h2 id="temp"></h2>
+      <p id="condition"></p>
+      <p id="prediction"></p>
+    </div>
+    <div id="forecast"></div>
+    <canvas id="tempChart"></canvas>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
